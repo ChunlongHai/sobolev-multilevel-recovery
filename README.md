@@ -6,3 +6,4 @@ Code and numerical records for *Certified recovery from point values on Sobolev 
 - [`sobolev_multilevel_recovery_v1.0.0.zip`](sobolev_multilevel_recovery_v1.0.0.zip): the original release (4 November 2026).
 
 See `README.txt` inside each archive for installation, verification and rerun instructions.
+The multilevel figure, called Figure 5 in `README.txt` inside the v2.0.0 archive (its number in an earlier version of the manuscript), is Figure 3 of the current manuscript.
